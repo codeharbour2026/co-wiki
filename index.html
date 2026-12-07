@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CO Wiki — Home</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">CO</span> Wiki</a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="index.html">Home</a>
+      <a href="terminology.html">Terminology</a>
+      <a href="how-it-works.html">How it works</a>
+      <a href="code-library.html">Code library</a>
+      <a href="templates.html">Templates</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">YOUR PERSONAL KNOWLEDGE BASE</p>
+      <h1>Learn it. Save it. <span>Build with it.</span></h1>
+      <p class="hero-copy">A home for computer terminology, technology explanations, reusable code and website templates.</p>
+      <form class="search-bar" action="#" role="search" onsubmit="return demoSearch(event)">
+        <span aria-hidden="true">⌕</span>
+        <input id="site-search" type="search" placeholder="Search CO Wiki..." aria-label="Search CO Wiki">
+        <button type="submit">Search</button>
+      </form>
+      <p class="search-note" id="search-message">Search is a placeholder for now — we'll connect it to your content later.</p>
+    </section>
+
+    <section class="section-heading">
+      <div><p class="eyebrow">EXPLORE</p><h2>Your knowledge library</h2></div>
+    </section>
+
+    <section class="feature-grid">
+      <a class="feature-card blue" href="terminology.html">
+        <span class="feature-icon">Aa</span><span class="card-kicker">01 · LOOK UP</span>
+        <h3>Terminology</h3><p>Understand computer terms, from APIs and DNS to Docker and virtualisation.</p><span class="card-link">Explore terms <b>→</b></span>
+      </a>
+      <a class="feature-card green" href="how-it-works.html">
+        <span class="feature-icon">⌘</span><span class="card-kicker">02 · UNDERSTAND</span>
+        <h3>How things work</h3><p>Longer explanations that break down the technology behind everyday things.</p><span class="card-link">Explore guides <b>→</b></span>
+      </a>
+      <a class="feature-card purple" href="code-library.html">
+        <span class="feature-icon">&lt;/&gt;</span><span class="card-kicker">03 · REUSE</span>
+        <h3>Code library</h3><p>Browse useful code snippets, learn what they do and copy them into projects.</p><span class="card-link">Browse code <b>→</b></span>
+      </a>
+      <a class="feature-card orange" href="templates.html">
+        <span class="feature-icon">▦</span><span class="card-kicker">04 · CUSTOMISE</span>
+        <h3>Templates</h3><p>Find website and project templates, preview them and customise their styles.</p><span class="card-link">Browse templates <b>→</b></span>
+      </a>
+    </section>
+    <section class="callout">
+      <div><p class="eyebrow">BUILT FOR YOUR PROJECTS</p><h2>One place for the things you learn and use.</h2><p>CO Wiki is designed to grow as your knowledge and projects grow.</p></div>
+      <span class="callout-symbol">CO<span>.</span></span>
+    </section>
+  </main>
+  <footer class="site-footer"><span>CO Wiki</span><span>Personal knowledge base · Self-hosted</span></footer>
+</body>
+</html>
