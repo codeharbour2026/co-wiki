@@ -3,7 +3,50 @@
 <body>
 <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">CO</span> Wiki</a><nav class="main-nav"><a href="index.html">Home</a><a href="terminology.html">Terminology</a><a href="how-it-works.html">How it works</a><a class="active" href="code-library.html">Code library</a><a href="templates.html">Templates</a></nav></header>
 <main class="container page-main"><p class="eyebrow">03 · REUSE</p><h1>Code library</h1><p class="page-intro">A standalone library for reusable code snippets. Browse by language or category, open a snippet, read its explanation and copy the code.</p>
-<div class="search-bar"><span>⌕</span><input type="search" placeholder="Search code snippets..."><button type="button">Search</button></div>
-<div class="filter-row"><span class="tag">All languages</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Python</span></div>
-<div class="placeholder-panel"><span class="placeholder-icon">&lt;/&gt;</span><h2>Your code collection starts here.</h2><p>Example snippets: search function, dark-mode toggle, navigation menu, API request and database connection.</p><span class="tag">Code marketplace-style browsing · No checkout</span></div>
-</main><footer class="site-footer"><span>CO Wiki</span><a href="index.html">← Back home</a></footer></body></html>
+<div class="search-bar"><span>⌕</span><input type="search" id="snippet-search" placeholder="Search code snippets..." aria-label="Search code snippets" autocomplete="off"><button type="button" id="snippet-clear">Clear</button></div>
+<div class="filter-row"><span class="tag">All languages</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag tag-lang">Python</span></div>
+<p class="snippet-count" id="snippet-count" aria-live="polite">Showing 10 snippets</p>
+<div class="snippet-grid" id="snippet-grid">
+<article class="snippet-card" data-search="Hello World Print a greeting with a reusable function. Basics python 01_hello_world.py">
+<div class="snippet-tags"><span class="tag tag-lang">Python</span><span class="tag">Basics</span></div>
+<h3>Hello World</h3><p>Print a greeting with a reusable function.</p><code class="snippet-file">01_hello_world.py</code>
+<div class="snippet-actions"><a class="btn-dl" href="snippets/python/basics/01_hello_world.py" download="01_hello_world.py">&darr; Download .py</a><a class="btn-view" href="snippets/python/basics/01_hello_world.py" target="_blank" rel="noopener">View code</a></div></article>
+<article class="snippet-card" data-search="User Input Ask for text and whole numbers with validation. Basics python 02_user_input.py">
+<div class="snippet-tags"><span class="tag tag-lang">Python</span><span class="tag">Basics</span></div>
+<h3>User Input</h3><p>Ask for text and whole numbers with validation.</p><code class="snippet-file">02_user_input.py</code>
+<div class="snippet-actions"><a class="btn-dl" href="snippets/python/basics/02_user_input.py" download="02_user_input.py">&darr; Download .py</a><a class="btn-view" href="snippets/python/basics/02_user_input.py" target="_blank" rel="noopener">View code</a></div></article>
+<article class="snippet-card" data-search="Number Calculator Add, subtract, multiply, divide with error handling. Maths python 03_number_calculator.py">
+<div class="snippet-tags"><span class="tag tag-lang">Python</span><span class="tag">Maths</span></div>
+<h3>Number Calculator</h3><p>Add, subtract, multiply, divide with error handling.</p><code class="snippet-file">03_number_calculator.py</code>
+<div class="snippet-actions"><a class="btn-dl" href="snippets/python/basics/03_number_calculator.py" download="03_number_calculator.py">&darr; Download .py</a><a class="btn-view" href="snippets/python/basics/03_number_calculator.py" target="_blank" rel="noopener">View code</a></div></article>
+<article class="snippet-card" data-search="Random Number Random numbers, list picks and dice rolls. Maths python 04_random_number.py">
+<div class="snippet-tags"><span class="tag tag-lang">Python</span><span class="tag">Maths</span></div>
+<h3>Random Number</h3><p>Random numbers, list picks and dice rolls.</p><code class="snippet-file">04_random_number.py</code>
+<div class="snippet-actions"><a class="btn-dl" href="snippets/python/basics/04_random_number.py" download="04_random_number.py">&darr; Download .py</a><a class="btn-view" href="snippets/python/basics/04_random_number.py" target="_blank" rel="noopener">View code</a></div></article>
+<article class="snippet-card" data-search="Password Generator Create secure random passwords with the secrets module. Security python 05_password_generator.py">
+<div class="snippet-tags"><span class="tag tag-lang">Python</span><span class="tag">Security</span></div>
+<h3>Password Generator</h3><p>Create secure random passwords with the secrets module.</p><code class="snippet-file">05_password_generator.py</code>
+<div class="snippet-actions"><a class="btn-dl" href="snippets/python/basics/05_password_generator.py" download="05_password_generator.py">&darr; Download .py</a><a class="btn-view" href="snippets/python/basics/05_password_generator.py" target="_blank" rel="noopener">View code</a></div></article>
+<article class="snippet-card" data-search="Countdown Timer Count down in MM:SS format in the terminal. Time python 06_countdown_timer.py">
+<div class="snippet-tags"><span class="tag tag-lang">Python</span><span class="tag">Time</span></div>
+<h3>Countdown Timer</h3><p>Count down in MM:SS format in the terminal.</p><code class="snippet-file">06_countdown_timer.py</code>
+<div class="snippet-actions"><a class="btn-dl" href="snippets/python/basics/06_countdown_timer.py" download="06_countdown_timer.py">&darr; Download .py</a><a class="btn-view" href="snippets/python/basics/06_countdown_timer.py" target="_blank" rel="noopener">View code</a></div></article>
+<article class="snippet-card" data-search="Date and Time Format, parse and compare dates and times. Time python 07_date_and_time.py">
+<div class="snippet-tags"><span class="tag tag-lang">Python</span><span class="tag">Time</span></div>
+<h3>Date and Time</h3><p>Format, parse and compare dates and times.</p><code class="snippet-file">07_date_and_time.py</code>
+<div class="snippet-actions"><a class="btn-dl" href="snippets/python/basics/07_date_and_time.py" download="07_date_and_time.py">&darr; Download .py</a><a class="btn-view" href="snippets/python/basics/07_date_and_time.py" target="_blank" rel="noopener">View code</a></div></article>
+<article class="snippet-card" data-search="Unit Converter Convert length, weight and volume units. Converters python 08_unit_converter.py">
+<div class="snippet-tags"><span class="tag tag-lang">Python</span><span class="tag">Converters</span></div>
+<h3>Unit Converter</h3><p>Convert length, weight and volume units.</p><code class="snippet-file">08_unit_converter.py</code>
+<div class="snippet-actions"><a class="btn-dl" href="snippets/python/basics/08_unit_converter.py" download="08_unit_converter.py">&darr; Download .py</a><a class="btn-view" href="snippets/python/basics/08_unit_converter.py" target="_blank" rel="noopener">View code</a></div></article>
+<article class="snippet-card" data-search="Temperature Converter Convert between Celsius, Fahrenheit and Kelvin. Converters python 09_temperature_converter.py">
+<div class="snippet-tags"><span class="tag tag-lang">Python</span><span class="tag">Converters</span></div>
+<h3>Temperature Converter</h3><p>Convert between Celsius, Fahrenheit and Kelvin.</p><code class="snippet-file">09_temperature_converter.py</code>
+<div class="snippet-actions"><a class="btn-dl" href="snippets/python/basics/09_temperature_converter.py" download="09_temperature_converter.py">&darr; Download .py</a><a class="btn-view" href="snippets/python/basics/09_temperature_converter.py" target="_blank" rel="noopener">View code</a></div></article>
+<article class="snippet-card" data-search="Word Counter Count words, sentences and the most common words. Text python 10_word_counter.py">
+<div class="snippet-tags"><span class="tag tag-lang">Python</span><span class="tag">Text</span></div>
+<h3>Word Counter</h3><p>Count words, sentences and the most common words.</p><code class="snippet-file">10_word_counter.py</code>
+<div class="snippet-actions"><a class="btn-dl" href="snippets/python/basics/10_word_counter.py" download="10_word_counter.py">&darr; Download .py</a><a class="btn-view" href="snippets/python/basics/10_word_counter.py" target="_blank" rel="noopener">View code</a></div></article>
+</div>
+<p class="snippet-empty" id="snippet-empty" hidden>No snippets match your search.</p>
+</main><footer class="site-footer"><span>CO Wiki</span><a href="index.html">← Back home</a></footer><script src="js/code-library.js"></script></body></html>
