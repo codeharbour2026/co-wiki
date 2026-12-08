@@ -1,0 +1,103 @@
+
+[
+  {
+    "id": "hello-world",
+    "name": "Hello World",
+    "description": "Prints a message to the terminal.",
+    "language": "Python",
+    "category": "Basics",
+    "difficulty": "Beginner",
+    "file": "snippets/python/basics/01_hello_world.py",
+    "icon": "👋"
+  },
+  {
+    "id": "user-input",
+    "name": "User Input",
+    "description": "Collects information from a user.",
+    "language": "Python",
+    "category": "Basics",
+    "difficulty": "Beginner",
+    "file": "snippets/python/basics/02_user_input.py",
+    "icon": "⌨️"
+  },
+  {
+    "id": "number-calculator",
+    "name": "Number Calculator",
+    "description": "Performs common mathematical operations.",
+    "language": "Python",
+    "category": "Basics",
+    "difficulty": "Beginner",
+    "file": "snippets/python/basics/03_number_calculator.py",
+    "icon": "🧮"
+  },
+  {
+    "id": "random-number",
+    "name": "Random Number",
+    "description": "Generates random numbers within a range.",
+    "language": "Python",
+    "category": "Basics",
+    "difficulty": "Beginner",
+    "file": "snippets/python/basics/04_random_number.py",
+    "icon": "🎲"
+  },
+  {
+    "id": "password-generator",
+    "name": "Password Generator",
+    "description": "Creates random passwords.",
+    "language": "Python",
+    "category": "Basics",
+    "difficulty": "Beginner",
+    "file": "snippets/python/basics/05_password_generator.py",
+    "icon": "🔐"
+  },
+  {
+    "id": "countdown-timer",
+    "name": "Countdown Timer",
+    "description": "Runs a countdown for a specified time.",
+    "language": "Python",
+    "category": "Basics",
+    "difficulty": "Beginner",
+    "file": "snippets/python/basics/06_countdown_timer.py",
+    "icon": "⏱️"
+  },
+  {
+    "id": "date-time",
+    "name": "Date and Time",
+    "description": "Gets the current date and time.",
+    "language": "Python",
+    "category": "Basics",
+    "difficulty": "Beginner",
+    "file": "snippets/python/basics/07_date_and_time.py",
+    "icon": "📅"
+  },
+  {
+    "id": "unit-converter",
+    "name": "Unit Converter",
+    "description": "Converts common measurements.",
+    "language": "Python",
+    "category": "Basics",
+    "difficulty": "Beginner",
+    "file": "snippets/python/basics/08_unit_converter.py",
+    "icon": "📏"
+  },
+  {
+    "id": "temperature-converter",
+    "name": "Temperature Converter",
+    "description": "Converts Celsius, Fahrenheit and Kelvin.",
+    "language": "Python",
+    "category": "Basics",
+    "difficulty": "Beginner",
+    "file": "snippets/python/basics/09_temperature_converter.py",
+    "icon": "🌡️"
+  },
+  {
+    "id": "word-counter",
+    "name": "Word Counter",
+    "description": "Counts words and characters in text.",
+    "language": "Python",
+    "category": "Basics",
+    "difficulty": "Beginner",
+    "file": "snippets/python/basics/10_word_counter.py",
+    "icon": "📝"
+  }
+]
