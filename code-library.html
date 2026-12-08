@@ -1,112 +1,134 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CO Wiki | Code Library</title>
+
+    <title>Code Library | CO Wiki</title>
+
     <link rel="stylesheet" href="css/style.css">
+
+    <meta name="description" content="Browse and download useful code snippets from CO Wiki.">
 </head>
+
 <body>
+
+    <!-- Navigation -->
+    <header class="site-header">
+        <div class="nav-container">
+            <a href="index.html" class="logo">CO <span>WIKI</span></a>
+
+            <nav class="navigation">
+                <a href="index.html">Home</a>
+                <a href="terminology.html">Terminology</a>
+                <a href="how-it-works.html">How Things Work</a>
+                <a href="code-library.html" class="active">Code Library</a>
+                <a href="templates.html">Templates</a>
+            </nav>
+        </div>
+    </header>
+
+
+    <!-- Main Code Library -->
     <main class="library">
-        <header class="library-header">
-            <div>
-                <p class="eyebrow">CO WIKI / CODE LIBRARY</p>
-                <h1>Code Marketplace</h1>
-                <p>Discover useful code snippets for your next project.</p>
+
+        <!-- Page heading -->
+        <section class="library-header">
+
+            <div class="library-heading-text">
+                <p class="eyebrow">CO WIKI / DEVELOPER RESOURCES</p>
+
+                <h1>Code Library</h1>
+
+                <p>
+                    Discover useful code snippets, utilities and reusable
+                    functions for your projects.
+                </p>
             </div>
+
             <div class="library-count">
-                <strong id="snippetCount">10</strong>
+                <strong id="snippetCount">0</strong>
                 <span>Snippets available</span>
             </div>
-        </header>
 
-        <div class="library-toolbar">
-            <input type="search" id="searchInput" placeholder="Search snippets..." aria-label="Search snippets">
+        </section>
+
+
+        <!-- Search and filtering -->
+        <section class="library-controls">
+
+            <div class="search-wrapper">
+                <span class="search-icon">⌕</span>
+
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search snippets, languages or tags..."
+                    aria-label="Search snippets"
+                >
+            </div>
+
             <select id="categoryFilter" aria-label="Filter by category">
                 <option value="all">All categories</option>
-                <option value="Basics">Basics</option>
-                <option value="Files and folders">Files and folders</option>
-                <option value="Data and storage">Data and storage</option>
-                <option value="Internet and networking">Internet and networking</option>
-                <option value="Automation">Automation</option>
-                <option value="Developer utilities">Developer utilities</option>
             </select>
-        </div>
 
-        <div class="snippet-grid" id="snippetGrid">
-            <article class="snippet-card" data-category="Basics">
-                <div class="card-top"><span class="category">BASICS</span><span class="language">PYTHON</span></div>
-                <div class="card-icon">👋</div><h3>Hello World</h3>
-                <p>Prints a message to the terminal. A simple starting point for Python projects.</p>
-                <div class="card-details"><span>Beginner</span><span>01 / 10</span></div>
-                <a class="download-button" href="snippets/python/basics/01_hello_world.py" download>Download snippet <span>↓</span></a>
-            </article>
-            <article class="snippet-card" data-category="Basics">
-                <div class="card-top"><span class="category">BASICS</span><span class="language">PYTHON</span></div>
-                <div class="card-icon">⌨️</div><h3>User Input</h3>
-                <p>Collects information from a user and makes it available to your program.</p>
-                <div class="card-details"><span>Beginner</span><span>02 / 10</span></div>
-                <a class="download-button" href="snippets/python/basics/02_user_input.py" download>Download snippet <span>↓</span></a>
-            </article>
-            <article class="snippet-card" data-category="Basics">
-                <div class="card-top"><span class="category">BASICS</span><span class="language">PYTHON</span></div>
-                <div class="card-icon">🧮</div><h3>Number Calculator</h3>
-                <p>Performs common mathematical operations on numbers.</p>
-                <div class="card-details"><span>Beginner</span><span>03 / 10</span></div>
-                <a class="download-button" href="snippets/python/basics/03_number_calculator.py" download>Download snippet <span>↓</span></a>
-            </article>
-            <article class="snippet-card" data-category="Basics">
-                <div class="card-top"><span class="category">BASICS</span><span class="language">PYTHON</span></div>
-                <div class="card-icon">🎲</div><h3>Random Number</h3>
-                <p>Generates random numbers within a specified range.</p>
-                <div class="card-details"><span>Beginner</span><span>04 / 10</span></div>
-                <a class="download-button" href="snippets/python/basics/04_random_number.py" download>Download snippet <span>↓</span></a>
-            </article>
-            <article class="snippet-card" data-category="Basics">
-                <div class="card-top"><span class="category">BASICS</span><span class="language">PYTHON</span></div>
-                <div class="card-icon">🔐</div><h3>Password Generator</h3>
-                <p>Creates random passwords using letters, numbers and symbols.</p>
-                <div class="card-details"><span>Beginner</span><span>05 / 10</span></div>
-                <a class="download-button" href="snippets/python/basics/05_password_generator.py" download>Download snippet <span>↓</span></a>
-            </article>
-            <article class="snippet-card" data-category="Basics">
-                <div class="card-top"><span class="category">BASICS</span><span class="language">PYTHON</span></div>
-                <div class="card-icon">⏱️</div><h3>Countdown Timer</h3>
-                <p>Runs a countdown for a specified number of seconds.</p>
-                <div class="card-details"><span>Beginner</span><span>06 / 10</span></div>
-                <a class="download-button" href="snippets/python/basics/06_countdown_timer.py" download>Download snippet <span>↓</span></a>
-            </article>
-            <article class="snippet-card" data-category="Basics">
-                <div class="card-top"><span class="category">BASICS</span><span class="language">PYTHON</span></div>
-                <div class="card-icon">📅</div><h3>Date and Time</h3>
-                <p>Gets the current date and time using Python.</p>
-                <div class="card-details"><span>Beginner</span><span>07 / 10</span></div>
-                <a class="download-button" href="snippets/python/basics/07_date_and_time.py" download>Download snippet <span>↓</span></a>
-            </article>
-            <article class="snippet-card" data-category="Basics">
-                <div class="card-top"><span class="category">BASICS</span><span class="language">PYTHON</span></div>
-                <div class="card-icon">📏</div><h3>Unit Converter</h3>
-                <p>Converts common measurements between different units.</p>
-                <div class="card-details"><span>Beginner</span><span>08 / 10</span></div>
-                <a class="download-button" href="snippets/python/basics/08_unit_converter.py" download>Download snippet <span>↓</span></a>
-            </article>
-            <article class="snippet-card" data-category="Basics">
-                <div class="card-top"><span class="category">BASICS</span><span class="language">PYTHON</span></div>
-                <div class="card-icon">🌡️</div><h3>Temperature Converter</h3>
-                <p>Converts temperatures between Celsius, Fahrenheit and Kelvin.</p>
-                <div class="card-details"><span>Beginner</span><span>09 / 10</span></div>
-                <a class="download-button" href="snippets/python/basics/09_temperature_converter.py" download>Download snippet <span>↓</span></a>
-            </article>
-            <article class="snippet-card" data-category="Basics">
-                <div class="card-top"><span class="category">BASICS</span><span class="language">PYTHON</span></div>
-                <div class="card-icon">📝</div><h3>Word Counter</h3>
-                <p>Counts words, characters and sentences in a block of text.</p>
-                <div class="card-details"><span>Beginner</span><span>10 / 10</span></div>
-                <a class="download-button" href="snippets/python/basics/10_word_counter.py" download>Download snippet <span>↓</span></a>
-            </article>
-        </div>
-        <p id="noResults" hidden>No snippets found. Try another search.</p>
+        </section>
+
+
+        <!-- Results heading -->
+        <section class="results-header">
+
+            <div>
+                <h2>Browse snippets</h2>
+                <p>Reusable code for your next project.</p>
+            </div>
+
+            <span id="resultsLabel">Loading snippets...</span>
+
+        </section>
+
+
+        <!-- Automatically generated cards -->
+        <section
+            class="snippet-grid"
+            id="snippetGrid"
+            aria-live="polite"
+        >
+            <p>Loading the code library...</p>
+        </section>
+
+
+        <!-- No results message -->
+        <section id="noResults" hidden>
+            <div class="empty-state">
+                <span>⌕</span>
+                <h2>No snippets found</h2>
+                <p>Try another search or select a different category.</p>
+            </div>
+        </section>
+
+
+        <!-- Error message -->
+        <section id="loadError" hidden>
+            <div class="empty-state">
+                <h2>Unable to load snippets</h2>
+                <p>Check that snippets/snippets.json exists and that the website is running through a local server.</p>
+            </div>
+        </section>
+
     </main>
-    <script src="js/main.js"></script>
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>CO Wiki &copy; 2026</p>
+        <p>A personal knowledge and developer library.</p>
+    </footer>
+
+
+    <!-- JSON catalogue loader -->
+    <script src="js/snippets.js"></script>
+
 </body>
 </html>
