@@ -1,8 +1,56 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Terminology — CO Wiki</title><link rel="stylesheet" href="css/style.css"></head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terminology | CO Wiki</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/terminology.css">
+</head>
 <body>
-<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">CO</span> Wiki</a><nav class="main-nav"><a href="index.html">Home</a><a class="active" href="terminology.html">Terminology</a><a href="how-it-works.html">How it works</a><a href="code-library.html">Code library</a><a href="templates.html">Templates</a></nav></header>
-<main class="container page-main"><p class="eyebrow">01 · LOOK UP</p><h1>Terminology</h1><p class="page-intro">A searchable dictionary of computer and technology terms. Each entry can have a definition, a plain-English explanation, examples and related terms.</p>
-<div class="search-bar"><span>⌕</span><input type="search" placeholder="Search terminology..."><button type="button">Search</button></div>
-<div class="placeholder-panel"><span class="placeholder-icon">Aa</span><h2>Your terminology collection starts here.</h2><p>Example entries to add: API, DNS, Docker, RAM, reverse proxy, server, virtualisation.</p><span class="tag">Content coming soon</span></div>
-</main><footer class="site-footer"><span>CO Wiki</span><a href="index.html">← Back home</a></footer></body></html>
+  <header class="site-header">
+    <div class="nav-container">
+      <a class="logo" href="index.html">CO Wiki</a>
+      <nav class="navigation" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a class="active" href="terminology.html">Terminology</a>
+        <a href="how-it-works.html">How Things Work</a>
+        <a href="code-library.html">Code Library</a>
+        <a href="templates.html">Templates</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="tw-page">
+    <section class="tw-heading">
+      <p class="tw-eyebrow">CO WIKI KNOWLEDGE BASE</p>
+      <h1>Computer Terminology</h1>
+      <p>Look up computer, networking, software and technology terms.</p>
+    </section>
+
+    <section class="tw-tools" aria-label="Search terminology">
+      <label class="tw-search-label" for="termSearch">Search terms</label>
+      <input id="termSearch" type="search" placeholder="Search DNS, server, HTML..." autocomplete="off">
+      <div class="tw-filter-row">
+        <label for="termCategory">Category</label>
+        <select id="termCategory">
+          <option value="all">All categories</option>
+        </select>
+        <span id="termCount" aria-live="polite">Loading terms...</span>
+      </div>
+    </section>
+
+    <section id="termGrid" class="tw-grid" aria-live="polite">
+      <p class="tw-status">Loading terminology...</p>
+    </section>
+    <p id="termEmpty" class="tw-status" hidden>No terms match your search.</p>
+    <p id="termError" class="tw-error" hidden>Could not load terminology. Check that data/terminology.json exists and that you are running the site through a local web server.</p>
+  </main>
+
+  <footer class="site-footer">
+    <p>CO Wiki · Your personal technology knowledge base</p>
+  </footer>
+
+  <script src="js/terminology.js"></script>
+</body>
+</html>

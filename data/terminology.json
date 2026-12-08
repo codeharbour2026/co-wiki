@@ -1,0 +1,631 @@
+[
+  {
+    "id": "term-01",
+    "term": "DNS",
+    "category": "Networking",
+    "fullName": "Domain Name System",
+    "definition": "Translates domain names into IP addresses so devices can find websites and services.",
+    "details": "Translates domain names into IP addresses so devices can find websites and services.",
+    "example": "When you visit example.com, DNS helps your device find the server's IP address.",
+    "related": [
+      "IP address",
+      "Domain name",
+      "DNS server"
+    ]
+  },
+  {
+    "id": "term-02",
+    "term": "IP Address",
+    "category": "Networking",
+    "fullName": "Internet Protocol address",
+    "definition": "A number that identifies a device or network interface on an IP network.",
+    "details": "A number that identifies a device or network interface on an IP network.",
+    "example": "A home router might give your laptop an address such as 192.168.1.20.",
+    "related": [
+      "IPv4",
+      "IPv6",
+      "Router"
+    ]
+  },
+  {
+    "id": "term-03",
+    "term": "Router",
+    "category": "Networking",
+    "fullName": "Network router",
+    "definition": "A device that connects networks and forwards data between them.",
+    "details": "A device that connects networks and forwards data between them.",
+    "example": "Your home router connects your home network to your internet provider.",
+    "related": [
+      "Switch",
+      "Gateway",
+      "LAN"
+    ]
+  },
+  {
+    "id": "term-04",
+    "term": "LAN",
+    "category": "Networking",
+    "fullName": "Local Area Network",
+    "definition": "A network that connects devices in a limited area, such as a home, school or office.",
+    "details": "A network that connects devices in a limited area, such as a home, school or office.",
+    "example": "Computers connected to the same home Wi-Fi are usually part of a LAN.",
+    "related": [
+      "WAN",
+      "Ethernet",
+      "Wi-Fi"
+    ]
+  },
+  {
+    "id": "term-05",
+    "term": "WAN",
+    "category": "Networking",
+    "fullName": "Wide Area Network",
+    "definition": "A network that connects devices or smaller networks across large distances.",
+    "details": "A network that connects devices or smaller networks across large distances.",
+    "example": "The internet is the largest example of a WAN.",
+    "related": [
+      "LAN",
+      "Internet",
+      "Router"
+    ]
+  },
+  {
+    "id": "term-06",
+    "term": "Wi-Fi",
+    "category": "Networking",
+    "fullName": "Wireless networking technology",
+    "definition": "A way for devices to connect to a local network wirelessly using radio signals.",
+    "details": "A way for devices to connect to a local network wirelessly using radio signals.",
+    "example": "A phone connects to your home network over Wi-Fi.",
+    "related": [
+      "Wireless",
+      "Access point",
+      "Router"
+    ]
+  },
+  {
+    "id": "term-07",
+    "term": "Ethernet",
+    "category": "Networking",
+    "fullName": "Wired networking technology",
+    "definition": "A common technology for connecting devices to a network using cables.",
+    "details": "A common technology for connecting devices to a network using cables.",
+    "example": "A desktop computer may use an Ethernet cable for a stable network connection.",
+    "related": [
+      "LAN",
+      "Switch",
+      "Network cable"
+    ]
+  },
+  {
+    "id": "term-08",
+    "term": "MAC Address",
+    "category": "Networking",
+    "fullName": "Media Access Control address",
+    "definition": "A hardware-level identifier assigned to a network interface.",
+    "details": "A hardware-level identifier assigned to a network interface.",
+    "example": "A router can use a device's MAC address when applying network access rules.",
+    "related": [
+      "IP address",
+      "Network interface"
+    ]
+  },
+  {
+    "id": "term-09",
+    "term": "DHCP",
+    "category": "Networking",
+    "fullName": "Dynamic Host Configuration Protocol",
+    "definition": "Automatically gives devices network settings such as an IP address.",
+    "details": "Automatically gives devices network settings such as an IP address.",
+    "example": "Your router's DHCP service may assign your laptop an address when it joins Wi-Fi.",
+    "related": [
+      "IP address",
+      "Router",
+      "DNS"
+    ]
+  },
+  {
+    "id": "term-10",
+    "term": "Subnet",
+    "category": "Networking",
+    "fullName": "Subnetwork",
+    "definition": "A smaller section of an IP network, defined by its network address and subnet mask or prefix.",
+    "details": "A smaller section of an IP network, defined by its network address and subnet mask or prefix.",
+    "example": "A home network might use the 192.168.1.0/24 subnet.",
+    "related": [
+      "Subnet mask",
+      "IP address",
+      "LAN"
+    ]
+  },
+  {
+    "id": "term-11",
+    "term": "Server",
+    "category": "Servers & Hosting",
+    "fullName": "Computer or software that provides a service",
+    "definition": "A server provides data, resources or functions to other computers called clients.",
+    "details": "A server provides data, resources or functions to other computers called clients.",
+    "example": "A file server lets several computers access shared files.",
+    "related": [
+      "Client",
+      "Hosting",
+      "Web server"
+    ]
+  },
+  {
+    "id": "term-12",
+    "term": "Client",
+    "category": "Servers & Hosting",
+    "fullName": "Requesting device or application",
+    "definition": "A client requests services or information from a server.",
+    "details": "A client requests services or information from a server.",
+    "example": "Your web browser is a client when it requests a webpage.",
+    "related": [
+      "Server",
+      "HTTP",
+      "API"
+    ]
+  },
+  {
+    "id": "term-13",
+    "term": "Web Server",
+    "category": "Servers & Hosting",
+    "fullName": "Software or computer serving websites",
+    "definition": "A web server receives web requests and sends website files or responses back.",
+    "details": "A web server receives web requests and sends website files or responses back.",
+    "example": "A web server sends your browser the HTML for a webpage.",
+    "related": [
+      "HTTP",
+      "Hosting",
+      "Website"
+    ]
+  },
+  {
+    "id": "term-14",
+    "term": "Hosting",
+    "category": "Servers & Hosting",
+    "fullName": "Making a service available on a network",
+    "definition": "Hosting means running a website, application or service on a computer that others can access.",
+    "details": "Hosting means running a website, application or service on a computer that others can access.",
+    "example": "A website host stores and serves your website files.",
+    "related": [
+      "Web server",
+      "Domain name",
+      "Self-hosting"
+    ]
+  },
+  {
+    "id": "term-15",
+    "term": "Self-hosting",
+    "category": "Servers & Hosting",
+    "fullName": "Hosting your own services",
+    "definition": "Running services on hardware or infrastructure that you control instead of relying entirely on a hosting provider.",
+    "details": "Running services on hardware or infrastructure that you control instead of relying entirely on a hosting provider.",
+    "example": "You could self-host a personal file server on a computer at home.",
+    "related": [
+      "Server",
+      "Docker",
+      "Port forwarding"
+    ]
+  },
+  {
+    "id": "term-16",
+    "term": "Port",
+    "category": "Networking",
+    "fullName": "Network communication endpoint",
+    "definition": "A numbered endpoint that helps a computer direct network traffic to the correct application or service.",
+    "details": "A numbered endpoint that helps a computer direct network traffic to the correct application or service.",
+    "example": "A web server commonly listens on port 80 for HTTP or 443 for HTTPS.",
+    "related": [
+      "TCP",
+      "UDP",
+      "Firewall"
+    ]
+  },
+  {
+    "id": "term-17",
+    "term": "Firewall",
+    "category": "Cybersecurity",
+    "fullName": "Network traffic filtering system",
+    "definition": "A firewall allows or blocks network traffic according to a set of security rules.",
+    "details": "A firewall allows or blocks network traffic according to a set of security rules.",
+    "example": "A firewall can block unexpected connections to a computer.",
+    "related": [
+      "Port",
+      "Network security",
+      "VPN"
+    ]
+  },
+  {
+    "id": "term-18",
+    "term": "Encryption",
+    "category": "Cybersecurity",
+    "fullName": "Scrambling information using a key",
+    "definition": "Encryption transforms readable data into protected data so it cannot be understood without the right key.",
+    "details": "Encryption transforms readable data into protected data so it cannot be understood without the right key.",
+    "example": "HTTPS encrypts information sent between your browser and a website.",
+    "related": [
+      "HTTPS",
+      "TLS",
+      "Decryption"
+    ]
+  },
+  {
+    "id": "term-19",
+    "term": "Authentication",
+    "category": "Cybersecurity",
+    "fullName": "Checking who someone or something is",
+    "definition": "Authentication verifies an identity before access is granted.",
+    "details": "Authentication verifies an identity before access is granted.",
+    "example": "Signing in with a password and a one-time code is multi-factor authentication.",
+    "related": [
+      "Password",
+      "MFA",
+      "Authorisation"
+    ]
+  },
+  {
+    "id": "term-20",
+    "term": "VPN",
+    "category": "Cybersecurity",
+    "fullName": "Virtual Private Network",
+    "definition": "A VPN creates an encrypted connection between your device and a VPN server or private network.",
+    "details": "A VPN creates an encrypted connection between your device and a VPN server or private network.",
+    "example": "A company may use a VPN so staff can securely access its internal network remotely.",
+    "related": [
+      "Encryption",
+      "Tunnel",
+      "Network"
+    ]
+  },
+  {
+    "id": "term-21",
+    "term": "Backup",
+    "category": "Data & Storage",
+    "fullName": "Extra copy of data",
+    "definition": "A backup is a separate copy of files or information that can be used if the originals are lost or damaged.",
+    "details": "A backup is a separate copy of files or information that can be used if the originals are lost or damaged.",
+    "example": "You might back up important documents to an external drive.",
+    "related": [
+      "Restore",
+      "Storage",
+      "Redundancy"
+    ]
+  },
+  {
+    "id": "term-22",
+    "term": "Database",
+    "category": "Data & Storage",
+    "fullName": "Organised collection of data",
+    "definition": "A database stores information in a structured way so it can be searched, changed and managed.",
+    "details": "A database stores information in a structured way so it can be searched, changed and managed.",
+    "example": "A school app might use a database to store student tasks.",
+    "related": [
+      "SQL",
+      "Table",
+      "Record"
+    ]
+  },
+  {
+    "id": "term-23",
+    "term": "SQL",
+    "category": "Data & Storage",
+    "fullName": "Structured Query Language",
+    "definition": "A language used to create, read, update and delete data in many relational databases.",
+    "details": "A language used to create, read, update and delete data in many relational databases.",
+    "example": "A query can use SQL to find all records in a table.",
+    "related": [
+      "Database",
+      "Query",
+      "Table"
+    ]
+  },
+  {
+    "id": "term-24",
+    "term": "Cloud Storage",
+    "category": "Data & Storage",
+    "fullName": "Online file storage",
+    "definition": "Cloud storage keeps files on remote servers that can be accessed over a network.",
+    "details": "Cloud storage keeps files on remote servers that can be accessed over a network.",
+    "example": "A file-sync service can keep documents available on multiple devices.",
+    "related": [
+      "Hosting",
+      "Backup",
+      "Sync"
+    ]
+  },
+  {
+    "id": "term-25",
+    "term": "CPU",
+    "category": "Hardware",
+    "fullName": "Central Processing Unit",
+    "definition": "The main processor that carries out instructions and calculations in a computer.",
+    "details": "The main processor that carries out instructions and calculations in a computer.",
+    "example": "A CPU runs the instructions needed to open and use an application.",
+    "related": [
+      "Core",
+      "RAM",
+      "GPU"
+    ]
+  },
+  {
+    "id": "term-26",
+    "term": "RAM",
+    "category": "Hardware",
+    "fullName": "Random Access Memory",
+    "definition": "Fast temporary memory used by programs and the operating system while a computer is running.",
+    "details": "Fast temporary memory used by programs and the operating system while a computer is running.",
+    "example": "More RAM can help a computer keep several large applications open at once.",
+    "related": [
+      "CPU",
+      "Storage",
+      "Memory"
+    ]
+  },
+  {
+    "id": "term-27",
+    "term": "GPU",
+    "category": "Hardware",
+    "fullName": "Graphics Processing Unit",
+    "definition": "A processor designed to handle graphics and many parallel calculations.",
+    "details": "A processor designed to handle graphics and many parallel calculations.",
+    "example": "A GPU helps render 3D graphics in games.",
+    "related": [
+      "CPU",
+      "VRAM",
+      "Graphics"
+    ]
+  },
+  {
+    "id": "term-28",
+    "term": "SSD",
+    "category": "Hardware",
+    "fullName": "Solid State Drive",
+    "definition": "A storage device that uses flash memory and has no moving mechanical parts.",
+    "details": "A storage device that uses flash memory and has no moving mechanical parts.",
+    "example": "An SSD stores your operating system, applications and files.",
+    "related": [
+      "HDD",
+      "Storage",
+      "NVMe"
+    ]
+  },
+  {
+    "id": "term-29",
+    "term": "Operating System",
+    "category": "Software",
+    "fullName": "System software that manages a computer",
+    "definition": "The operating system manages hardware and provides the environment where applications run.",
+    "details": "The operating system manages hardware and provides the environment where applications run.",
+    "example": "macOS, Windows and Linux are operating systems.",
+    "related": [
+      "Kernel",
+      "Application",
+      "Driver"
+    ]
+  },
+  {
+    "id": "term-30",
+    "term": "Application",
+    "category": "Software",
+    "fullName": "Program designed for a user task",
+    "definition": "An application is software that helps a user perform a particular activity.",
+    "details": "An application is software that helps a user perform a particular activity.",
+    "example": "A web browser, calculator or notes app is an application.",
+    "related": [
+      "Software",
+      "Operating system",
+      "GUI"
+    ]
+  },
+  {
+    "id": "term-31",
+    "term": "GUI",
+    "category": "Software",
+    "fullName": "Graphical User Interface",
+    "definition": "A way to use software through visual elements such as windows, buttons and menus.",
+    "details": "A way to use software through visual elements such as windows, buttons and menus.",
+    "example": "Clicking a button in a settings window is interacting with a GUI.",
+    "related": [
+      "CLI",
+      "Interface",
+      "Application"
+    ]
+  },
+  {
+    "id": "term-32",
+    "term": "CLI",
+    "category": "Software",
+    "fullName": "Command Line Interface",
+    "definition": "A way to interact with a computer by entering text commands.",
+    "details": "A way to interact with a computer by entering text commands.",
+    "example": "You can use Terminal on macOS to run commands through a CLI.",
+    "related": [
+      "Terminal",
+      "Shell",
+      "GUI"
+    ]
+  },
+  {
+    "id": "term-33",
+    "term": "API",
+    "category": "Software",
+    "fullName": "Application Programming Interface",
+    "definition": "A set of rules that lets one program communicate with another program or service.",
+    "details": "A set of rules that lets one program communicate with another program or service.",
+    "example": "A weather app might use an API to request forecast information.",
+    "related": [
+      "Request",
+      "Response",
+      "JSON"
+    ]
+  },
+  {
+    "id": "term-34",
+    "term": "Open Source",
+    "category": "Software",
+    "fullName": "Software with publicly available source code under a licence",
+    "definition": "Open-source software lets people inspect, use and often modify its source code under the project's licence.",
+    "details": "Open-source software lets people inspect, use and often modify its source code under the project's licence.",
+    "example": "Many Linux distributions are built from open-source software.",
+    "related": [
+      "Source code",
+      "Licence",
+      "Repository"
+    ]
+  },
+  {
+    "id": "term-35",
+    "term": "HTML",
+    "category": "Web Development",
+    "fullName": "HyperText Markup Language",
+    "definition": "The markup language used to define the structure and content of webpages.",
+    "details": "The markup language used to define the structure and content of webpages.",
+    "example": "HTML marks parts of a page as headings, paragraphs, links and images.",
+    "related": [
+      "CSS",
+      "JavaScript",
+      "Browser"
+    ]
+  },
+  {
+    "id": "term-36",
+    "term": "CSS",
+    "category": "Web Development",
+    "fullName": "Cascading Style Sheets",
+    "definition": "A language used to control the appearance and layout of webpages.",
+    "details": "A language used to control the appearance and layout of webpages.",
+    "example": "CSS can change colours, spacing, fonts and card layouts.",
+    "related": [
+      "HTML",
+      "Selector",
+      "Responsive design"
+    ]
+  },
+  {
+    "id": "term-37",
+    "term": "JavaScript",
+    "category": "Web Development",
+    "fullName": "Programming language commonly used on websites",
+    "definition": "JavaScript adds behaviour and interactivity to webpages and can also run outside browsers.",
+    "details": "JavaScript adds behaviour and interactivity to webpages and can also run outside browsers.",
+    "example": "A search box can use JavaScript to filter terminology entries as you type.",
+    "related": [
+      "HTML",
+      "CSS",
+      "DOM"
+    ]
+  },
+  {
+    "id": "term-38",
+    "term": "HTTP",
+    "category": "Web Development",
+    "fullName": "Hypertext Transfer Protocol",
+    "definition": "A protocol used to transfer requests and responses between web clients and servers.",
+    "details": "A protocol used to transfer requests and responses between web clients and servers.",
+    "example": "A browser uses HTTP to request a webpage from a web server.",
+    "related": [
+      "HTTPS",
+      "Request",
+      "Response"
+    ]
+  },
+  {
+    "id": "term-39",
+    "term": "HTTPS",
+    "category": "Web Development",
+    "fullName": "HTTP Secure",
+    "definition": "A secure version of HTTP that uses encryption through TLS.",
+    "details": "A secure version of HTTP that uses encryption through TLS.",
+    "example": "A browser uses HTTPS to communicate securely with a website.",
+    "related": [
+      "HTTP",
+      "TLS",
+      "Encryption"
+    ]
+  },
+  {
+    "id": "term-40",
+    "term": "JSON",
+    "category": "Web Development",
+    "fullName": "JavaScript Object Notation",
+    "definition": "A text format for storing and exchanging structured data using objects and arrays.",
+    "details": "A text format for storing and exchanging structured data using objects and arrays.",
+    "example": "CO Wiki can store its terminology entries in a JSON file.",
+    "related": [
+      "API",
+      "JavaScript",
+      "Data"
+    ]
+  },
+  {
+    "id": "term-41",
+    "term": "Docker",
+    "category": "Virtualisation",
+    "fullName": "Container platform",
+    "definition": "Docker is a platform for building and running applications in containers.",
+    "details": "Docker is a platform for building and running applications in containers.",
+    "example": "You can run a web application in a Docker container without installing all its dependencies directly on the host.",
+    "related": [
+      "Container",
+      "Image",
+      "Compose"
+    ]
+  },
+  {
+    "id": "term-42",
+    "term": "Container",
+    "category": "Virtualisation",
+    "fullName": "Isolated application environment",
+    "definition": "A container packages an application and its dependencies so it can run in a consistent environment.",
+    "details": "A container packages an application and its dependencies so it can run in a consistent environment.",
+    "example": "A container can run a small website service on a home server.",
+    "related": [
+      "Docker",
+      "Image",
+      "Virtual machine"
+    ]
+  },
+  {
+    "id": "term-43",
+    "term": "Virtual Machine",
+    "category": "Virtualisation",
+    "fullName": "Software-based computer",
+    "definition": "A virtual machine runs an operating system inside software on a physical computer.",
+    "details": "A virtual machine runs an operating system inside software on a physical computer.",
+    "example": "You could run a Linux virtual machine on a Mac for testing.",
+    "related": [
+      "Hypervisor",
+      "Container",
+      "Operating system"
+    ]
+  },
+  {
+    "id": "term-44",
+    "term": "Repository",
+    "category": "Software",
+    "fullName": "Project storage location",
+    "definition": "A repository stores a project's files and often its version history.",
+    "details": "A repository stores a project's files and often its version history.",
+    "example": "A Git repository can hold the source code for CO Wiki.",
+    "related": [
+      "Git",
+      "Commit",
+      "Version control"
+    ]
+  },
+  {
+    "id": "term-45",
+    "term": "Git",
+    "category": "Software",
+    "fullName": "Version control system",
+    "definition": "Git records changes to files so developers can track, compare and restore versions of a project.",
+    "details": "Git records changes to files so developers can track, compare and restore versions of a project.",
+    "example": "You can use Git to see how your website's code changed over time.",
+    "related": [
+      "Repository",
+      "Commit",
+      "Branch"
+    ]
+  }
+]

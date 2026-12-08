@@ -1,0 +1,105 @@
+/* CO Wiki terminology page styles.
+   Kept under the .tw- prefix so they do not overwrite styles on other pages. */
+
+.tw-page {
+  width: min(1100px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 48px 0 64px;
+  color: var(--text, #e9edf5);
+}
+
+.tw-heading { margin-bottom: 30px; }
+.tw-eyebrow {
+  margin: 0 0 10px;
+  color: var(--accent, #7c9cff);
+  font-size: .76rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+}
+.tw-heading h1 { margin: 0 0 10px; font-size: clamp(2rem, 5vw, 3rem); }
+.tw-heading > p:last-child { margin: 0; color: var(--muted, #9ca8bb); }
+
+.tw-tools {
+  padding: 20px;
+  margin-bottom: 24px;
+  border: 1px solid var(--border, #293449);
+  border-radius: 16px;
+  background: var(--surface, #151d2b);
+}
+.tw-search-label, .tw-filter-row label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: .88rem;
+  font-weight: 650;
+}
+#termSearch, #termCategory {
+  box-sizing: border-box;
+  min-height: 44px;
+  border: 1px solid var(--border, #354158);
+  border-radius: 9px;
+  background: var(--background, #0d1420);
+  color: inherit;
+  font: inherit;
+}
+#termSearch { width: 100%; padding: 10px 13px; }
+.tw-filter-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+.tw-filter-row label { margin: 0; }
+#termCategory { padding: 8px 12px; }
+#termCount { margin-left: auto; color: var(--muted, #9ca8bb); font-size: .88rem; }
+
+.tw-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
+  gap: 18px;
+}
+.tw-card {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid var(--border, #293449);
+  border-radius: 15px;
+  background: var(--surface, #151d2b);
+  transition: transform .18s ease, border-color .18s ease;
+}
+.tw-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent, #7c9cff);
+}
+.tw-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 17px;
+}
+.tw-category {
+  padding: 5px 9px;
+  border-radius: 99px;
+  background: var(--tag-bg, #25334d);
+  color: var(--accent, #a9bcff);
+  font-size: .72rem;
+  font-weight: 700;
+}
+.tw-id { color: var(--muted, #8290a6); font-size: .68rem; }
+.tw-term { margin: 0 0 3px; font-size: 1.35rem; }
+.tw-full-name { margin: 0 0 13px; color: var(--muted, #9ca8bb); font-size: .87rem; }
+.tw-definition { margin: 0; line-height: 1.6; }
+.tw-details { margin-top: 17px; padding-top: 13px; border-top: 1px solid var(--border, #293449); }
+.tw-details summary { cursor: pointer; color: var(--accent, #a9bcff); font-size: .88rem; font-weight: 650; }
+.tw-detail-text, .tw-example, .tw-related { color: var(--muted, #aab5c6); font-size: .88rem; line-height: 1.6; }
+.tw-small-heading { margin: 14px 0 4px; font-size: .82rem; }
+.tw-example, .tw-related { margin: 0; }
+.tw-status, .tw-error { padding: 20px; color: var(--muted, #9ca8bb); }
+.tw-error { color: #ff9a9a; }
+[hidden] { display: none !important; }
+
+@media (max-width: 600px) {
+  .tw-page { width: min(100% - 24px, 1100px); padding-top: 30px; }
+  .tw-tools { padding: 15px; }
+  #termCount { width: 100%; margin-left: 0; }
+}
