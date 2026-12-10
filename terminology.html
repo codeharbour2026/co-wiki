@@ -1,56 +1,47 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Terminology | CO Wiki</title>
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/terminology.css">
+  <script src="js/terminology.js" defer></script>
 </head>
 <body>
   <header class="site-header">
-    <div class="nav-container">
-      <a class="logo" href="index.html">CO Wiki</a>
-      <nav class="navigation" aria-label="Main navigation">
-        <a href="index.html">Home</a>
-        <a class="active" href="terminology.html">Terminology</a>
-        <a href="how-it-works.html">How Things Work</a>
-        <a href="code-library.html">Code Library</a>
-        <a href="templates.html">Templates</a>
-      </nav>
-    </div>
+    <a class="brand" href="index.html"><span class="brand-mark">CO</span> Wiki</a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a class="active" href="terminology.html">Terminology</a>
+      <a href="how-it-works.html">How it works</a>
+      <a href="code-library.html">Code library</a>
+      <a href="templates.html">Templates</a>
+    </nav>
   </header>
 
   <main class="tw-page">
     <section class="tw-heading">
-      <p class="tw-eyebrow">CO WIKI KNOWLEDGE BASE</p>
+      <p class="tw-eyebrow">YOUR PERSONAL KNOWLEDGE BASE</p>
       <h1>Computer Terminology</h1>
       <p>Look up computer, networking, software and technology terms.</p>
     </section>
-
     <section class="tw-tools" aria-label="Search terminology">
       <label class="tw-search-label" for="termSearch">Search terms</label>
       <input id="termSearch" type="search" placeholder="Search DNS, server, HTML..." autocomplete="off">
       <div class="tw-filter-row">
         <label for="termCategory">Category</label>
-        <select id="termCategory">
-          <option value="all">All categories</option>
-        </select>
+        <select id="termCategory"><option value="all">All categories</option></select>
         <span id="termCount" aria-live="polite">Loading terms...</span>
       </div>
     </section>
-
     <section id="termGrid" class="tw-grid" aria-live="polite">
       <p class="tw-status">Loading terminology...</p>
     </section>
     <p id="termEmpty" class="tw-status" hidden>No terms match your search.</p>
-    <p id="termError" class="tw-error" hidden>Could not load terminology. Check that data/terminology.json exists and that you are running the site through a local web server.</p>
+    <p id="termError" class="tw-error" hidden>Could not load terminology. Please check the data/terminology.json file.</p>
   </main>
 
-  <footer class="site-footer">
-    <p>CO Wiki · Your personal technology knowledge base</p>
-  </footer>
-
-  <script src="js/terminology.js"></script>
+  <footer class="site-footer"><span>CO Wiki</span><span>Personal knowledge base · Self-hosted</span></footer>
 </body>
 </html>
