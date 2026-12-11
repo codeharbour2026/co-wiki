@@ -1,9 +1,94 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Templates — CO Wiki</title><link rel="stylesheet" href="css/style.css"></head>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse and customise reusable website templates in CO Wiki.">
+  <title>Website Templates — CO Wiki</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/templates.css">
+  <script src="js/templates.js" defer></script>
+</head>
 <body>
-<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">CO</span> Wiki</a><nav class="main-nav"><a href="index.html">Home</a><a href="terminology.html">Terminology</a><a href="how-it-works.html">How it works</a><a href="code-library.html">Code library</a><a class="active" href="templates.html">Templates</a></nav></header>
-<main class="container page-main"><p class="eyebrow">04 · CUSTOMISE</p><h1>Templates</h1><p class="page-intro">A separate catalogue of website and project templates. Preview a template, change its settings and generate updated code for your own project.</p>
-<div class="search-bar"><span>⌕</span><input type="search" placeholder="Search templates..."><button type="button">Search</button></div>
-<div class="filter-row"><span class="tag">All templates</span><span class="tag">Websites</span><span class="tag">Components</span><span class="tag">Project starters</span></div>
-<div class="placeholder-panel"><span class="placeholder-icon">▦</span><h2>Your template collection starts here.</h2><p>Future customisation tools could include colour pickers, font choices, spacing controls, border radius and live previews.</p><span class="tag">Live customiser planned</span></div>
-</main><footer class="site-footer"><span>CO Wiki</span><a href="index.html">← Back home</a></footer></body></html>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">CO</span> Wiki</a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="terminology.html">Terminology</a>
+      <a href="how-it-works.html">How it works</a>
+      <a href="code-library.html">Code library</a>
+      <a class="active" href="templates.html">Templates</a>
+    </nav>
+  </header>
+
+  <main class="container templates-page">
+    <section class="templates-hero">
+      <div>
+        <p class="eyebrow">04 · CUSTOMISE</p>
+        <h1>Find a base.<br><span>Make it yours.</span></h1>
+        <p class="page-intro">Ready-made website foundations you can preview, recolour and download. Start with a layout, then make it fit your project.</p>
+      </div>
+      <div class="hero-stamp" aria-hidden="true"><span>CO</span><b>WEB<br>TOOLS</b></div>
+    </section>
+
+    <section class="template-store" aria-label="Template catalogue">
+      <div class="store-heading">
+        <div><p class="eyebrow">THE COLLECTION</p><h2>Website templates</h2></div>
+        <span id="templateCount" class="store-count">Loading templates…</span>
+      </div>
+      <div class="store-toolbar">
+        <label class="template-search"><span aria-hidden="true">⌕</span><input id="templateSearch" type="search" placeholder="Search templates…" aria-label="Search templates"></label>
+        <div class="template-filters" id="templateFilters" aria-label="Filter templates">
+          <button class="filter-chip active" type="button" data-filter="All">All</button>
+          <button class="filter-chip" type="button" data-filter="Portfolio">Portfolios</button>
+          <button class="filter-chip" type="button" data-filter="Business">Business</button>
+          <button class="filter-chip" type="button" data-filter="Shop">Shops</button>
+          <button class="filter-chip" type="button" data-filter="Starter">Website bases</button>
+        </div>
+      </div>
+      <div class="template-grid" id="templateGrid" aria-live="polite">
+        <p class="store-loading">Loading the collection…</p>
+      </div>
+      <p class="store-error" id="templateError" hidden>Couldn't load the template catalogue. Refresh the page to try again.</p>
+    </section>
+
+    <section class="customiser-section" id="customiser">
+      <div class="customiser-heading">
+        <div><p class="eyebrow">MAKE IT YOURS</p><h2>Customise your portfolio</h2><p>Change the colours and watch the preview update. Download a standalone HTML file when you're happy.</p></div>
+        <span class="customiser-status"><i></i> Live preview</span>
+      </div>
+      <div class="customiser-layout">
+        <aside class="customiser-controls" aria-label="Portfolio appearance settings">
+          <div class="control-group">
+            <h3>Colour scheme</h3>
+            <label class="colour-control"><span>Primary colour</span><span class="colour-input-wrap"><input id="primaryColour" type="color" value="#159a78"><output id="primaryHex">#159A78</output></span></label>
+            <label class="colour-control"><span>Background</span><span class="colour-input-wrap"><input id="backgroundColour" type="color" value="#101b30"><output id="backgroundHex">#101B30</output></span></label>
+            <label class="colour-control"><span>Text colour</span><span class="colour-input-wrap"><input id="textColour" type="color" value="#f3f6fb"><output id="textHex">#F3F6FB</output></span></label>
+          </div>
+          <div class="control-group">
+            <h3>Quick schemes</h3>
+            <div class="scheme-list">
+              <button class="scheme-swatch selected" type="button" data-primary="#159a78" data-background="#101b30" data-text="#f3f6fb" aria-label="Emerald night scheme"><span style="--swatch-primary:#159a78;--swatch-bg:#101b30"></span><b>Emerald night</b></button>
+              <button class="scheme-swatch" type="button" data-primary="#6d75e8" data-background="#111426" data-text="#f5f5ff" aria-label="Indigo scheme"><span style="--swatch-primary:#6d75e8;--swatch-bg:#111426"></span><b>Indigo</b></button>
+              <button class="scheme-swatch" type="button" data-primary="#d97745" data-background="#201914" data-text="#fff5ed" aria-label="Warm studio scheme"><span style="--swatch-primary:#d97745;--swatch-bg:#201914"></span><b>Warm studio</b></button>
+              <button class="scheme-swatch" type="button" data-primary="#2583d8" data-background="#f3f6fa" data-text="#172235" aria-label="Clean light scheme"><span style="--swatch-primary:#2583d8;--swatch-bg:#f3f6fa"></span><b>Clean light</b></button>
+            </div>
+          </div>
+          <div class="control-actions">
+            <button class="download-template" id="downloadTemplate" type="button">Download website <span>↓</span></button>
+            <button class="reset-template" id="resetTemplate" type="button">Reset colours</button>
+            <p id="downloadStatus" class="download-status" role="status">Downloads as one HTML file. No setup or dependencies.</p>
+          </div>
+        </aside>
+        <div class="preview-area">
+          <div class="preview-topbar"><span><i></i><i></i><i></i></span><b>portfolio-preview</b><small>LIVE</small></div>
+          <iframe id="portfolioPreview" title="Live developer portfolio template preview" src="templates/developer-portfolio/index.html?embed=1&primary=%23159a78&background=%23101b30&text=%23f3f6fb"></iframe>
+        </div>
+      </div>
+    </section>
+    <p class="templates-footnote">More templates will be added to this collection over time. Each template is designed to be edited, not locked into a builder.</p>
+  </main>
+
+  <footer class="site-footer"><span>CO Wiki</span><a href="index.html">← Back home</a></footer>
+</body>
+</html>
