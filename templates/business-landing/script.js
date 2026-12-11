@@ -1,0 +1,1 @@
+(() => {const p=new URLSearchParams(location.search);const valid=v=>/^#[0-9a-f]{6}$/i.test(v||"");const r=document.documentElement;[["primary","--site-primary"],["background","--site-bg"],["text","--site-text"]].forEach(([k,v])=>{if(valid(p.get(k)))r.style.setProperty(v,p.get(k));});})();
