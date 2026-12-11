@@ -1,36 +1,6 @@
 [
-  {
-    "id": "developer-portfolio",
-    "name": "Developer Portfolio",
-    "category": "Portfolio",
-    "description": "A clean personal site for showing your work, skills, projects and contact details.",
-    "style": "Modern & minimal",
-    "status": "Available",
-    "path": "templates/developer-portfolio/index.html",
-    "features": ["Responsive layout", "Colour customiser", "Single-file download"]
-  },
-  {
-    "id": "business-landing",
-    "name": "Business Landing Page",
-    "category": "Business",
-    "description": "A professional starting point for a service business, studio or small company.",
-    "style": "Professional",
-    "status": "Coming soon"
-  },
-  {
-    "id": "online-shop",
-    "name": "Online Shop",
-    "category": "Shop",
-    "description": "A storefront foundation with product cards, categories and a clear shopping layout.",
-    "style": "Storefront",
-    "status": "Coming soon"
-  },
-  {
-    "id": "blank-starter",
-    "name": "Blank Website Base",
-    "category": "Starter",
-    "description": "A lightweight starting point with navigation, sections and a footer ready to customise.",
-    "style": "Starter",
-    "status": "Coming soon"
-  }
+  {"id":"developer-portfolio","name":"Developer Portfolio","category":"Portfolio","description":"A clean personal site for showing your work, skills, projects and contact details.","style":"Modern & minimal","status":"Available","path":"templates/developer-portfolio/index.html","features":["Responsive layout","Colour customiser","Single-file download"]},
+  {"id":"business-landing","name":"Business Landing Page","category":"Business","description":"A professional starting point for a service business, studio or small company.","style":"Professional","status":"Available","path":"templates/business-landing/index.html","features":["Responsive layout","Service sections","Colour customiser","Single-file download"]},
+  {"id":"online-shop","name":"Online Shop","category":"Shop","description":"A storefront foundation with product cards, categories and a clear shopping layout.","style":"Storefront","status":"Available","path":"templates/online-shop/index.html","features":["Product grid","Demo bag counter","Colour customiser","Single-file download"]},
+  {"id":"blank-starter","name":"Blank Website Base","category":"Starter","description":"A lightweight starting point with navigation, sections and a footer ready to customise.","style":"Starter","status":"Available","path":"templates/blank-starter/index.html","features":["Responsive layout","Reusable sections","Colour customiser","Single-file download"]}
 ]
