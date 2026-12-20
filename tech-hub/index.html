@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A curated directory of Linux distributions, Raspberry Pi projects, homelab tools and technology resources.">
+  <title>Tech Hub | Co-Wiki</title>
+  <link rel="stylesheet" href="css/tech-hub.css">
+  <script src="js/tech-hub.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html"><span class="brand-mark">CW</span><span>Co-Wiki <small>TECH HUB</small></span></a>
+    <nav aria-label="Main navigation">
+      <a href="../index.html">Co-Wiki home</a>
+      <a class="active" href="index.html">Tech Hub</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">EXPLORE · LEARN · BUILD</p>
+      <h1>Your technology <span>launchpad.</span></h1>
+      <p class="hero-copy">A curated collection of useful websites, operating systems, hardware projects and tools for curious builders.</p>
+      <a class="hero-link" href="#directory">Explore the directory <span aria-hidden="true">↓</span></a>
+      <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+    </section>
+    <section class="directory" id="directory">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE DIRECTORY</p><h2>Find your next tool.</h2></div>
+        <p id="result-count" class="result-count" aria-live="polite"></p>
+      </div>
+      <label class="search-wrap">
+        <span aria-hidden="true">⌕</span>
+        <input id="search" type="search" placeholder="Search Linux, Raspberry Pi, Docker..." autocomplete="off">
+        <kbd>/</kbd>
+      </label>
+      <div class="filters" id="filters" aria-label="Filter resources">
+        <button class="filter active" data-category="all" type="button">All resources</button>
+        <button class="filter" data-category="linux" type="button">Linux</button>
+        <button class="filter" data-category="raspberry-pi" type="button">Raspberry Pi</button>
+        <button class="filter" data-category="homelab" type="button">Homelab</button>
+        <button class="filter" data-category="hardware" type="button">Hardware</button>
+        <button class="filter" data-category="websites" type="button">Websites</button>
+      </div>
+      <div id="resource-grid" class="resource-grid" aria-live="polite"></div>
+      <div id="empty-state" class="empty-state" hidden>
+        <div class="empty-icon">⌕</div><h3>No matches found</h3>
+        <p>Try another search or choose a different category.</p>
+        <button id="clear-search" class="text-button" type="button">Clear filters</button>
+      </div>
+    </section>
+    <section class="suggestion">
+      <div><p class="eyebrow">GROW THE DIRECTORY</p><h2>Know a useful resource?</h2><p>Keep this directory useful by adding trustworthy tools and official documentation.</p></div>
+      <a href="https://github.com/" target="_blank" rel="noopener noreferrer">Explore GitHub ↗</a>
+    </section>
+  </main>
+  <footer><span>Co-Wiki · Tech Hub</span><span>Curated for curious minds.</span></footer>
+</body>
+</html>
